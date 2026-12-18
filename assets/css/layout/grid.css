@@ -6,8 +6,9 @@
     "passions hobbies   hobbies";
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
+  width: 100%;
   max-width: 960px;
-  margin: 0 auto;
+  margin: auto;
 }
 
 .card--intro    { grid-area: intro; }
